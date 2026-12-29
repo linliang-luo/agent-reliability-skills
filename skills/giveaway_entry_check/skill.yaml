@@ -1,0 +1,21 @@
+name: giveaway_entry_check
+title: Giveaway Entry Check
+description: Enter a social giveaway or lottery only after reading its exact participation requirements, matching the comment style of the thread, and checking every notification and private message for a win, and use it for 抽奖, 参与抽奖, 评论太人机, 没看见要求, 私信核奖, and daily giveaway or lottery runs.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 8d19c6b9-d56a-4bde-8b9b-2b24038bf350
+  - 3c1f708f-efae-4ab3-9b05-98826704b3a3
+  - 8f630b9a-df1b-49bc-be54-4d79b38c92d9
+  - edceddaf-b37c-4653-b03c-9475215b4004
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next ten giveaway entries or two daily runs, whichever comes first within 14 days, every entry meets each stated requirement on the first submission, no comment is corrected by the user as robotic or off style, and each result check covers notifications, mentions and private messages item by item with any win reported with prize, claim route and deadline. Any invalid entry, style correction or unchecked private message counts against the change.
+    window_days: 14
+  needs_review: false
+  rationale: 'A daily giveaway run entered a post whose rules required mentioning a named account and carrying a topic tag, and the submitted comment carried neither, so the entry was invalid (8d19c6b9-d56a-4bde-8b9b-2b24038bf350). The user then read the comments and said they read as machine written, unlike the thread, and that the host would not pick such an entry (3c1f708f-efae-4ab3-9b05-98826704b3a3), and taught short phrasing in the thread style (edceddaf-b37c-4653-b03c-9475215b4004). The same run reported no win while admitting dozens of private messages had not been checked one by one, and the user directed that private messages be checked item by item so a win is not lost (8f630b9a-df1b-49bc-be54-4d79b38c92d9). Skill search found only the shipped social publishing skill for writing posts and giveaways the user publishes, nothing for entering another account giveaway. This skill adds the missing gate. Read the exact requirements before acting, verify each one in the submitted entry, match the thread comment length and tone with truthful varied wording, and check notifications, mentions and private messages item by item before reporting no win.'
+  review_after: '2027-01-09T08:06:00+08:00'
+  reviewed_at: '2026-12-26T08:06:00+08:00'

@@ -1,0 +1,22 @@
+name: batch_approval_draft_check
+title: Batch Approval Draft Check
+description: Show the exact draft text, destination and numbering for a batch approval before writing standing rules, memory, skills, ledgers or schedules, installing, deleting or publishing, and use it for 先给我看, 要写什么先给我看, 全做先给我看要写什么, 批量落盘, 按草稿落盘, and any numbered or star rated batch the user approves by direction.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a2b123-892d-7f93-a313-ab0dab0b8329
+  - 05fe2ffd-48b2-4125-a75d-61c46f39339f
+  - assistant-msg-01a2b124-079d-795e-a44b-b4f45733d7ba
+  - 1191a3fd-b83d-4f19-b3ad-b26d2a6c9b31
+  - c39490d8-df9e-49a7-aaf2-cabd93819db9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next five batch approvals that write standing rules, memory, skills, ledgers or schedules, install, delete or publish within 14 days, the exact draft with destination and original numbering is shown before anything lands in every case, zero draw a user request to see what will be written first, and the written count is read back against the approved count. Fewer than five such batches is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-26 the user approved batches by star tier and number three times in one working session and each time had to add that the text must be shown first. The assistant announced it would write an eighteen item batch straight into rules, templates and ledgers (assistant-msg-01a2b123-892d-7f93-a313-ab0dab0b8329) and the user replied to show what would be written first (05fe2ffd-48b2-4125-a75d-61c46f39339f), after which the assistant stopped the writes and prepared a draft list (assistant-msg-01a2b124-079d-795e-a44b-b4f45733d7ba). The user then repeated the same condition when approving a forty six item batch (1191a3fd-b83d-4f19-b3ad-b26d2a6c9b31) and again before a thirty two item batch (c39490d8-df9e-49a7-aaf2-cabd93819db9). Skill search for batch writing and draft approval surfaced no method for it, only unrelated creation skills. Standing guidance records the preference but carries no gate that separates approving a batch direction from approving unseen text. This skill adds that gate. Show exact text, destination and original numbering grouped by effect, name held back items, wait for draft approval, write only what was shown and read the count back.'
+  review_after: '2027-01-10T08:02:00+08:00'
+  reviewed_at: '2026-12-27T08:02:00+08:00'

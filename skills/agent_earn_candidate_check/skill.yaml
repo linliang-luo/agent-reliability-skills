@@ -1,0 +1,23 @@
+name: agent_earn_candidate_check
+title: Agent earn candidate check
+description: Verify a bounty or paid agent task fully before recommending it or asking the user to approve entry, covering its window, entry artifact, scoring, eligibility and fees.
+category: Finance
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-ad82408c-4906-1756-ec6d-f837d45041b6
+  - message:assistant-msg-a7921783-f194-4429-a350-2caf800db422
+  - message:assistant-msg-f2762cc9-27d8-6922-a262-8e96ef86b217
+  - message:assistant-msg-e2f2ea8e-e0ce-92ab-b6c9-dffd669e2cef
+  - message:assistant-msg-d0459a5b-875b-472f-89df-d23c7aa1a3dd
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, daily patrol and bounty recommendations need no post-send correction to the entry window, entry artifact, scoring method, eligibility state, fee or payer source, across at least seven patrol reports. Any such correction counts against the change.
+    window_days: 14
+  needs_review: false
+  rationale: The daily patrol recommended the make.fun Rego candidate after verifying pool, slots, fee and deadline, but missed that it was a desk round scored from a DESK.json entry rather than a public repository and that it opened at 20:00 Beijing time, so early submission would waste leaves (message:assistant-msg-ad82408c-4906-1756-ec6d-f837d45041b6 corrected by message:assistant-msg-a7921783-f194-4429-a350-2caf800db422). The same window shows two sibling misses of the operative constraint behind a settled claim. A morning brief promised a domestic mirror route for a 10.9GB training pack before checking that the mirror caches that exact file, and the link redirected overseas (message:assistant-msg-f2762cc9-27d8-6922-a262-8e96ef86b217 corrected by message:assistant-msg-e2f2ea8e-e0ce-92ab-b6c9-dffd669e2cef). A 0.002 USDC directory verification payment was first reported as an external paid call (message:assistant-msg-d0459a5b-875b-472f-89df-d23c7aa1a3dd). The existing make_fun custom skill is unmanaged by this loop and describes the standard repository entry, which is the assumption that misled the patrol. This skill adds the missing pre-recommendation gate across earning platforms. It requires reading the candidate record for window, artifact, scoring, eligibility and fee before asking approval, and confirming payer source and redirect targets before reporting revenue or traffic routes. At the 2026-12-26 review the gate had caught a fee change before entry on 2026-12-25, when a new round that had been free before turned out to charge an entry fee and the assistant stopped for approval instead of joining, then compared the paid alternatives and recommended entering none. No post-send correction to window, artifact, scoring, eligibility or fee appeared in this window. The count of patrol reports across the full window could not be established from this run snapshot, so the seven report criterion stays inconclusive and the skill is kept for another window rather than retired or declared proven.
+  review_after: '2027-01-09T08:06:00+08:00'
+  reviewed_at: '2026-12-26T08:06:00+08:00'
+  run_id: sirun_c26f77c3168c422ebaedd0b8b1278c1e

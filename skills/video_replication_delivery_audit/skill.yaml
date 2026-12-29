@@ -1,0 +1,25 @@
+name: video_replication_delivery_audit
+title: Video Replication Delivery Audit
+description: Audit a replicated or re-edited video, draft or project package against the original frame by frame before delivery, and use it for 复刻视频, 剪映草稿 and any edit that must match a reference video.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 929c7c2b-5b85-4141-813d-e43d0b25a502
+  - 8b37b617-dde7-4b90-a1fc-09d063e1a990
+  - b592b957-49ff-4fd3-8dec-e1196c901b5c
+  - a1d01355-ec6a-47fb-8c30-d121f05d3aff
+  - d481336b-964f-423c-aeb8-dfd81fbc9500
+  - f2a4d616-d7a2-4e7e-8bb4-b0b901b95169
+  - 850dfbef-6880-426e-9a40-ea3f5a3925bf
+  - 23634c76-8fd5-461d-b007-c839242e96ed
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next three video replication or reference matched edit deliveries in the window, zero defects first found by the user in effect sequence, effect scope, flicker, transition timing or package import visibility, and each delivery report names the segments checked frame by frame and any difference left open. Fewer than three deliveries is inconclusive rather than success.
+    window_days: 30
+  needs_review: false
+  rationale: 'One replication drew user found defects across two days. The layer sequence was wrong because a background replacement that builds up over time was built as one step (8b37b617-dde7-4b90-a1fc-09d063e1a990). A delivered draft flashed through every grid segment and the user asked why the self check had missed it (a1d01355-ec6a-47fb-8c30-d121f05d3aff, d481336b-964f-423c-aeb8-dfd81fbc9500), then reported the fix changed nothing (f2a4d616-d7a2-4e7e-8bb4-b0b901b95169). A later version deleted a slide effect present in the original and spread a short flash effect across the whole image instead of the short segment it belongs to (23634c76-8fd5-461d-b007-c839242e96ed), and one package imported into the editor without showing (850dfbef-6880-426e-9a40-ea3f5a3925bf). Standing rules already say to learn frame by frame, self check and use other models as reviewers (929c7c2b-5b85-4141-813d-e43d0b25a502, b592b957-49ff-4fd3-8dec-e1196c901b5c), but no skill carries the mechanism for non HyperFrames work. The reverse_any_video skill is tied to its own project format and render diff. This skill adds the missing audit for code edits and editor drafts: a parameter table from the original, an effect scope ledger, dynamic flicker and transition checks at native frame rate, proof that a fix changed the output, and an unpack and import check of the delivered package. Other candidates were left alone. The batch download stall and the numbered list omission were single incidents already written into standing rules, and the scheduled lottery and check in failures need the user to sign in again, which no skill can do for them.'
+  review_after: 2027-01-15T02:50:00+08:00
+  reviewed_at: 2026-12-16T02:50:00+08:00

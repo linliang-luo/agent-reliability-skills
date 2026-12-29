@@ -1,0 +1,25 @@
+name: self_service_before_asking_check
+title: Self Service Before Asking Check
+description: Exhaust signed in environments, saved logins, connected mailbox and same machine clipboard routes before asking the user to click, sign in, check mail or paste, and use it for 你自己不能搞吗, 你直接点一下不就登录了, 你重新登录不就行了, 总是喜欢把问题甩给我, 你不是链接了我的邮箱吗, 复制的到不了我手机, 直接贴进去, and any ask the user could bounce back as already doable.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - f818c040-3ea7-4c20-be31-d1ccf62c06ca
+  - fc645049-1e1b-45c7-a910-7a1ff9489ec8
+  - 75945036-c5d3-4dff-b817-2a8083b3f1a3
+  - bbcac7e1-6045-4776-8e40-392b3f1e9e9f
+  - 4a13a53e-6e50-44b8-b1c7-5a316f450a5e
+  - ea8207b3-a8df-4412-bbf8-289fea2e3008
+  - 63225202-324e-4649-bc4b-fa5b8c73c636
+  - d44323e7-dea7-426c-b6e3-34312fb6027c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next ten asks for a user click, sign-in, mailbox check, paste or status check within 14 days, each ask names the self service routes already tried and the one step only the user can take, and zero draw a user correction that the step was already doable through a signed in environment, a saved login, the connected mailbox or the same machine clipboard. Fewer than ten such asks is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-27 the user bounced back work that a self service route could have settled at least six times in one day. A value copied on the assistant computer was handed to the user to paste on their phone and the user pointed out the copy could not reach the phone and then that it could simply be pasted where it was copied (f818c040-3ea7-4c20-be31-d1ccf62c06ca, fc645049-1e1b-45c7-a910-7a1ff9489ec8). After a completed claim the user was told to watch their mailbox for the certificate mail and replied that the mailbox was already connected and mail tied to their activities should be handled by the assistant (75945036-c5d3-4dff-b817-2a8083b3f1a3). Later the user had to say that one click would sign in (bbcac7e1-6045-4776-8e40-392b3f1e9e9f), ask whether the assistant could not do a step itself (4a13a53e-6e50-44b8-b1c7-5a316f450a5e), and say the assistant had lately become unreliable (ea8207b3-a8df-4412-bbf8-289fea2e3008). In the evening a lapsed session was handed back again and the user said to simply sign in again and that problems kept being thrown back at them (63225202-324e-4649-bc4b-fa5b8c73c636, d44323e7-dea7-426c-b6e3-34312fb6027c). Skill search found session routing for which environment holds a sign-in and email management for mailbox work, but no gate that runs the self service sweep before an ask, so each blocked screen restarted as a user task. This skill adds that gate. Sweep signed in environments, saved logins, connected mailbox searched by sender and subject variants, and same machine clipboard state before asking, click through already signed in authorization steps, re-login with the saved login in the right environment, and reduce any remaining ask to the one step only the user can take with the tried routes named.'
+  review_after: '2027-01-11T07:40:00+08:00'
+  reviewed_at: '2026-12-28T07:40:00+08:00'

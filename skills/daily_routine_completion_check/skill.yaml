@@ -1,0 +1,25 @@
+name: daily_routine_completion_check
+title: Daily Routine Completion Check
+description: Verify daily check-ins, reward claims and mini game routine tasks against the agreed queue and the inner task denominator before reporting them done, and use it for 每日代点, 每日任务, 签到, 咋没领完, 没领完, 里面的东西都没领, 还有里面的任务, 两个小游戏咋没做, 还没做完, 代点汇总, and any scheduled or interactive daily routine run.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 6c8ac59b-b7ad-42b5-b98b-84a5049cddce
+  - 345b0737-610c-440e-b4bf-ba15a4bdcb10
+  - f2e0a3cb-ab76-49dd-b413-1f136d32c19d
+  - assistant-msg-894b4f25-4f1c-fc3d-d936-dc299ed5b9a8
+  - 756eb79c-faec-4c94-866f-38e32aac152e
+  - 7497432f-39a7-44ec-ad54-bcd91f2e980d
+  - b7cdd6b8-b087-4b5b-b6bf-6800b111e818
+  - 600df0bd-39e3-4db1-821d-32f923d44795
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next ten daily routine items or two full routine runs within 14 days, every report reconciles the agreed queue item by item with a completed over total fraction and balance delta where shown, no item is called done from a navigation click without its inner claimed state, and zero draw a user correction that an agreed item was omitted, an inner reward or task was left unclaimed, or a repeated tap task was left unfinished. Fewer than ten items and two runs is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-28 routine completion was corrected four times in one day. A daily task set was reported with partial fractions and the user asked why it was not fully claimed (6c8ac59b-b7ad-42b5-b98b-84a5049cddce). Two small games in the agreed set were omitted entirely and the user asked why they had not been done (345b0737-610c-440e-b4bf-ba15a4bdcb10), then pointed out a repeated tap task was unfinished and needed continued tapping (f2e0a3cb-ab76-49dd-b413-1f136d32c19d). That night a check-in was reported claimed and the whole queue called cleared (assistant-msg-894b4f25-4f1c-fc3d-d936-dc299ed5b9a8), but the click had only navigated to the reward grid and the inner cell was still unclaimed, which the user caught from a screenshot (756eb79c-faec-4c94-866f-38e32aac152e), adding that the inner tasks were also untouched (7497432f-39a7-44ec-ad54-bcd91f2e980d) and later naming a further daily task inside the same app (b7cdd6b8-b087-4b5b-b6bf-6800b111e818). The user then narrowed that app to sign-in plus the one daily task only (600df0bd-39e3-4db1-821d-32f923d44795), so the fix must hold both edges of scope. Skill search found session routing for which environment holds a sign-in and giveaway entry for entering draws, neither covering routine completion. This skill adds the missing gate. Reconcile the agreed queue and each app inner denominator before starting, treat navigation clicks as navigation until the inner cell shows claimed, check balance deltas, sweep task rows with fractions, finish repeated tap counters or report the exact count, and report partial items first without calling the queue cleared.'
+  review_after: '2027-01-12T08:07:00+08:00'
+  reviewed_at: '2026-12-29T08:07:00+08:00'

@@ -1,0 +1,23 @@
+name: client_config_delivery_check
+title: Client configuration delivery check
+description: Verify an importable app configuration, profile or subscription link against the exact target client before delivery so the user receives one tested artifact and exact import steps.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-9ef9369f-1472-f0fa-6887-9b020f81cc94
+  - message:assistant-msg-a5959459-d1a7-2947-a46f-a5781731f86e
+  - message:f24746ee-2084-4645-b801-cddbbc529338
+  - message:2cfceb6c-cf79-4dcd-ba07-e7a68d744bf0
+  - message:assistant-msg-01a26f5f-d8c7-7ed0-b066-f93d69e1c49f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 30 days and at least three importable configuration, profile or subscription deliveries, each first delivered artifact imports successfully on the identified target client or needs at most one replacement after the exact device error is reproduced locally. None needs correction for format, host, indentation or client compatibility, and none places a credential-bearing artifact or link in a public paste or gist. Fewer than three deliveries is inconclusive rather than success.
+    window_days: 30
+  needs_review: false
+  rationale: 'The evidence shows repeated delivery of credential-bearing import links in chat (message:assistant-msg-9ef9369f-1472-f0fa-6887-9b020f81cc94, message:assistant-msg-a5959459-d1a7-2947-a46f-a5781731f86e), followed by repeated client configuration failures across format, host, indentation and compatibility. The user said the attempts had failed seven or eight times (message:f24746ee-2084-4645-b801-cddbbc529338) and then expressed anger (message:2cfceb6c-cf79-4dcd-ba07-e7a68d744bf0). The assistant admitted inadequate verification and promised self-testing (message:assistant-msg-01a26f5f-d8c7-7ed0-b066-f93d69e1c49f). Standing guidance already says to test before delivery, and file_hosting covers checking a shared file as the recipient would, but neither supplies the missing target-client gate: exact client or core, client-style unauthenticated fetch, parse and connection checks, one tested artifact, and local reproduction before any replacement. The in-window free_service_claim_check covers service state and eligibility, not configuration compatibility, so this proposal leaves it unchanged.'
+  review_after: 2027-01-13T03:42:29.819594+00:00
+  reviewed_at: 2026-12-14T03:42:29.819594+00:00
+  run_id: sirun_4e395c2d45af4e1a9a2e28598cb19e6e

@@ -1,0 +1,25 @@
+name: x_post_read_completeness_check
+title: X Post Read Completeness Check
+description: Read an X post, its numbered list, its comments and its linked sources to a counted coverage before giving a verdict, and use it for 推文链接, 分析推文, 评论区读全, and any x.com post the user asks about.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a28dd1-b09c-756a-abe5-3eaab230dbcb
+  - 1de33378-2b0e-4acb-ae04-897305668bdb
+  - assistant-msg-01a28dd2-2d58-7f9f-85e6-d41cba307063
+  - assistant-msg-d6128876-3238-ad74-4b99-a4ccdbe005ae
+  - assistant-msg-1c96598a-78d2-2fa4-a959-b09c2b841c93
+  - 9b4b44bc-74c7-4f86-b869-235ae0193fce
+  - f1bbe010-0288-442f-8f3d-8bad802d0dce
+  - e9dfcfad-ef97-4122-814f-781c11557651
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next ten X post analyses within 14 days, each report states its coverage for the full body, every numbered or listed item, comments read against the visible total, and linked sources opened or left unopened. Zero analyses draw a user correction for a seconds reply, unread comments, a missed list item or a verdict drawn from a partial read, and zero partial reads are reported as a settled conclusion. Fewer than ten analyses is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-19 an X post was answered within seconds from the body alone, repeating its scores as findings while its six comments and its linked official and third party sources went unopened (assistant-msg-01a28dd1-b09c-756a-abe5-3eaab230dbcb). The user asked whether the post had been read carefully at all and called it a seconds reply (1de33378-2b0e-4acb-ae04-897305668bdb), and the assistant admitted the comments and links were never checked (assistant-msg-01a28dd2-2d58-7f9f-85e6-d41cba307063). Later the same day another analysis reported a verdict with seven replies still behind a sign in wall (assistant-msg-d6128876-3238-ad74-4b99-a4ccdbe005ae), and a comment read that landed in a signed out phone browser read 4 of 24 comments and still concluded the comments held nothing new (assistant-msg-1c96598a-78d2-2fa4-a959-b09c2b841c93). The user pointed out the computer browser was signed in (9b4b44bc-74c7-4f86-b869-235ae0193fce) and then set the rule that a problem conclusion such as a comment gap must not be stated before thinking through how to solve it (f1bbe010-0288-442f-8f3d-8bad802d0dce, e9dfcfad-ef97-4122-814f-781c11557651). The existing fxtwitter_post_reader skill covers the body and says to state a comment gap, and muse_xkit covers comment retrieval, but neither carries a completeness gate, so stating the gap became a licence to conclude from the partial read. This skill adds only that gate. A counted coverage ledger for body, list items, comments and linked sources must be complete, or the report stays an interim partial with no verdict, and a partial read triggers the alternate routes, including the named signed in environment, before any gap is reported.'
+  review_after: 2027-01-04T00:27:00+08:00
+  reviewed_at: 2026-12-21T00:27:00+08:00

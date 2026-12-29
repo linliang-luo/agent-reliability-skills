@@ -1,0 +1,26 @@
+name: free_service_claim_check
+title: Free service claim check
+description: Verify free, trial, cheap or connected service claims before recommending, registering, scheduling or relying on them, covering provisioned state, recurring terms, eligibility gates and dedicated versus shared capacity, and use it for 免费, 羊毛, 免费额度, 免费云电脑, 一人一台, 共享池, 排队, 试用, 占坑, and any free or cheap service claim.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-04f36f84-b68b-6c49-818b-8ecb0f7a7d0c
+  - message:assistant-msg-fd5172f2-3e72-ec70-50cc-2aa2632f4387
+  - message:assistant-msg-6bfa3831-47f0-472f-9462-a4e8c2f85d49
+  - message:assistant-msg-3a6b415a-a4ca-4c78-875a-622049ddd975
+  - message:assistant-msg-09605434-1ff1-326f-18f7-4a162f863e18
+  - bcb0a891-3ee6-44d0-bf71-0d7315512ccf
+  - ea957a41-0ec9-4fdb-9a47-f9df7a595118
+  - assistant-msg-01a2b328-cf52-7fcf-8e6a-e70a88a624b8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 14 days and at least five free, trial, cheap or connected service evaluations, every report labels the service as claimed, registered, waitlisted, provisioned or usable, and none needs a post-send correction about provisioned state, one-time versus recurring terms, expiry, quota, dedicated versus shared capacity, queueing, model or feature tier, identity, card, region or surface availability. Fewer than five evaluations is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: The window shows the same mechanism three times. A VPS recommendation presented ClodHost as lifetime free and Railway as monthly credit without a card (message:assistant-msg-04f36f84-b68b-6c49-818b-8ecb0f7a7d0c), then registration showed a waitlist place with no machine and a one-time 30-day trial (message:assistant-msg-fd5172f2-3e72-ec70-50cc-2aa2632f4387). A free US number was proposed before its identity and face verification gate was known (message:assistant-msg-6bfa3831-47f0-472f-9462-a4e8c2f85d49, corrected by message:assistant-msg-3a6b415a-a4ca-4c78-875a-622049ddd975). A daily Doubao check-in was scheduled before the exact web surface was verified, and its first run failed because the web version had no check-in entry (message:assistant-msg-09605434-1ff1-326f-18f7-4a162f863e18, cron run bcb0a891-3ee6-44d0-bf71-0d7315512ccf). Existing agent_earn_candidate_check covers bounties and paid agent tasks and remained inside its measurement window at that time, so that proposal did not alter it. Skill search found no general free-service state check. The new skill adds the missing state taxonomy and pre-registration, pre-scheduling gates for non-earning services, accounts, quotas and check-ins. Review 2026-12-27 - the criterion was not met. A free cloud computer was rated on a plan allowing two to three machines at once without checking whether any machine was reserved, a real attempt queued in a shared pool, and the user corrected the one machine per user reading (ea957a41-0ec9-4fdb-9a47-f9df7a595118). The assistant admitted it had checked the quota number and not the queue (assistant-msg-01a2b328-cf52-7fcf-8e6a-e70a88a624b8), and a Chinese free cloud computer query did not surface this skill in search. The update adds the capacity model gate, queue testing at the intended load, exact model tier verification on the account surface, and Chinese triggers, and extends the window instead of declaring the skill proven.
+  review_after: '2027-01-10T08:02:00+08:00'
+  reviewed_at: '2026-12-27T08:02:00+08:00'
+  run_id: sirun_bb7d0e57214146268c446c78b37aec9d

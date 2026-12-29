@@ -1,0 +1,28 @@
+name: social_publishing_landing_check
+title: Social Publishing Landing Check
+description: Verify the destination link and report the exact live post when publishing promotional content on an account the user manages, and use it for 引流帖, 发帖报备, and any post whose purpose is traffic or conversion.
+category: Communication
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - subagent-progress:ea42b2af-a6e7-668c-814d-94dc303c3178:completion:8bf2a5f9-4207-4b86-8d5e-2acf629449e3
+  - assistant-msg-98f84501-2c99-efc7-5bbe-4e7fab054422
+  - assistant-msg-2470195d-8c7e-81ea-6234-658301d8ae38
+  - 333ec23a-2d73-4139-8824-4ad500e25c79
+  - 535b5a9c-e0f6-471c-88da-9335fc0b530c
+  - dc2574d2-85a4-45b6-adf2-f32c4dd71f1c
+  - 096cca57-a054-4603-8dd8-7dcf91716917
+  - 7c79ffa9-4c70-4f83-8379-2fcfdabb2c2f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next five promotional posts published on accounts the user manages within 30 days, each same turn report gives the exact published text, platform, account and live URL, and the live readback shows every required destination link present in the post or its immediate reply. Zero posts are first discovered by the user as unreported or missing a required link. Fewer than five such posts is inconclusive rather than success.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-18 a delegated draft review warned in its handoff that the promotional copy carried no destination links and that publishing without them would leave the traffic with nowhere to land (subagent-progress:ea42b2af-a6e7-668c-814d-94dc303c3178:completion:8bf2a5f9-4207-4b86-8d5e-2acf629449e3). The post still went out on one platform as a two part thread with the wording unchanged and no links (assistant-msg-98f84501-2c99-efc7-5bbe-4e7fab054422), while a second destination did carry them, and the completion report named neither the exact text nor the live URLs (assistant-msg-2470195d-8c7e-81ea-6234-658301d8ae38). The user then had to ask to see the post (333ec23a-2d73-4139-8824-4ad500e25c79), ask for the exact wording (535b5a9c-e0f6-471c-88da-9335fc0b530c), ask who had filled their account with over twenty posts (dc2574d2-85a4-45b6-adf2-f32c4dd71f1c), and point out that a traffic post without the product links cannot drive traffic (096cca57-a054-4603-8dd8-7dcf91716917), calling it a basic error not to repeat (7c79ffa9-4c70-4f83-8379-2fcfdabb2c2f). The shipped social_publishing skill already says to confirm links reach the intended page, read the post back and return each public link, but it treats the link as one detail among many, so a length limit edit and a split into a thread dropped the one field the post existed for, and a warning sitting in a handoff never became a hard requirement in the publishing assignment. This amendment adds only that missing mechanism. A required destination link is a non optional field carried from draft and handoff into every publishing assignment, preserved ahead of prose when a platform limit forces an edit, and verified in the live readback per destination before the post is reported done, with the exact text, platform, account and live URL reported in the same turn.'
+  review_after: 2027-01-18T08:37:00+08:00
+  reviewed_at: 2026-12-19T08:37:00+08:00

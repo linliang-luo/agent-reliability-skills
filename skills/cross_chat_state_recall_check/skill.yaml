@@ -1,0 +1,62 @@
+name: cross_chat_state_recall_check
+title: Cross Chat State Recall Check
+description: Verify assets, quotas, completion state and known capabilities against memory, ledgers and the relevant side chat before answering, reminding or sending a report from the current chat alone, and use it for 咱们有没有, 所有模型, 还有多少额度, 发了没, 做完没, 提醒, 催办, 遗漏提醒, 午夜提醒, 同步侧聊最新进度, 发错对话, 专用对话, 半成品并入正式汇报, 合并一条, 重复汇报, 1采纳, 选项指代, 短回复指代, 技能盘点, 淘汰候选, 合并候选, 原本作用, 为什么没用上, 不是已经开始了吗, 怎么停报了, 咋样了, 凭印象说话, 一点记忆都没有, 你把他关了, 别试了, 退出控制, 总数几条, 盘点自家资产, and any inventory, prune or merge decision, status recall, report delivery, proactive pending work report, embedded count, or stop, close, delete or disable action.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 3f321586-0372-471d-8e07-2dcb81a7cef6
+  - assistant-msg-01a294af-d0da-7191-8b4f-fca6c3cbfd87
+  - a79a7d01-6f03-4f11-84ac-ca5ca0f94502
+  - assistant-msg-01a294b1-6610-79fa-8f48-a91338f84e96
+  - assistant-msg-01a2984d-dde4-75e5-865b-d8dd60121ca2
+  - 3098e65b-4673-4699-8814-db0f805587f2
+  - daa2e22c-c47b-404a-b843-03e61d5b48e4
+  - assistant-msg-01a29855-7f53-782b-8b9e-01dcb2fa0f29
+  - 2362273b-e6a4-4e78-a982-5e0963a57bdb
+  - assistant-msg-01a29856-b316-738a-a01e-01c110b07621
+  - assistant-msg-01a29679-a2c7-7106-af7c-7fd91dd511c2
+  - 9697a93c-390e-4de2-beec-75ba651d557d
+  - a2968099-54e7-4809-9c9e-08737c32e4a6
+  - assistant-msg-01a294b7-0305-7af6-9a70-d3dd73954cfc
+  - assistant-msg-831b4083-c1bd-d24f-7b7e-af564c1d8916
+  - ea8349b0-d631-4234-bccc-76a39ac04088
+  - assistant-msg-01a29e84-23f0-78de-b6f4-f1805c58fadc
+  - 83bf1f3a-c100-4d59-bdf3-1854aaaf32ae
+  - assistant-msg-01a29e86-23c1-7506-9732-1274bbbc0ddd
+  - 51691776-e70c-478d-86b3-4a81b6453f00
+  - 01041b2f-7370-4980-aad6-912e61566c60
+  - assistant-msg-01a2a63b-7939-703f-86c5-9893ba691d07
+  - 4821f1a1-3d33-4a43-b225-5d3f4793e204
+  - 0df5a7ec-8723-4b79-b767-3051f9e64986
+  - assistant-msg-01a2a63b-be27-7384-a065-2c2a4f35c13a
+  - 08fe17b3-cd11-40fd-bdd1-c341d4f4a979
+  - 24599bd9-afe7-4517-a576-7717449434ad
+  - assistant-msg-01a2a640-e2d3-79a9-b324-4f7576a0a68a
+  - c75b944b-8279-4d01-b8b4-92c92cd81fed
+  - 37887344-8a98-4695-9a80-94d354f13073
+  - f62796f9-b9a3-4924-9453-87f516120b2b
+  - 5e33f138-370d-4295-a1c0-f7bf31f3906b
+  - f2484c26-fee3-48ce-b837-ad2baacabaeb
+  - assistant-msg-9a786c92-c30c-f502-8a16-44bd18c2a64c
+  - 4a04c61c-e7fe-82be-aaac-e984e8f6cd08
+  - 118cee39-bf54-4217-8375-f2f7dca6fb9f
+  - assistant-msg-01a2bdb0-380c-7150-bb62-d7031d1f3aa8
+  - 45c409d0-4dfe-4661-906d-731d8e17fb3b
+  - assistant-msg-01a2be26-50c3-791c-afe1-e033ce05d547
+  - 5e98bb0c-63e2-86da-82e1-7b06a7c0fc66
+  - 911fd58e-836f-8637-b37f-6cebebedbe87
+  - assistant-msg-01a2bcb1-b17d-75ba-ab17-ac2d10a10337
+  - 41b64954-2546-85c8-99b6-999082470877
+  - 5f230440-4a02-86f4-98dc-3b9603d91d3c
+  - 1b70d6c7-cf4c-889c-a422-79d3b777d520
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next ten inventory, recall, reminder, scheduled or patrol report deliveries and short numbered or approval replies within 14 days, each report lands in its dedicated destination chat with no item repeated from a partial version of the same round, each short reply is matched to its exact option label or confirmed before a consequential dispatch, and zero draw a user correction for a wrong destination chat, a duplicate or unmerged report, a misread referent, a prune inventory missing purpose, reason unused or merge candidates, a retirement reason resting on an unavailable alternative, a status reported from an overtaken snapshot, a promised progress report time passing in silence, a count or total stated from an older snapshot inside another report, or a stop, close, delete or disable acted on from an instruction overtaken by a later instruction or a manual start. Fewer than ten such deliveries and replies combined is inconclusive rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-21 the same recall failure recurred in four chats. Asked for all models obtained with quotas, the assistant answered in seconds with only the recent wave until the user asked whether items were missing, then admitted several were left out (3f321586-0372-471d-8e07-2dcb81a7cef6, assistant-msg-01a294af-d0da-7191-8b4f-fca6c3cbfd87, a79a7d01-6f03-4f11-84ac-ca5ca0f94502, assistant-msg-01a294b1-6610-79fa-8f48-a91338f84e96). Asked about a claimed high memory GPU tier, it said it had no measured record and reported only the tier in current use, until the user reminded it of the claim, and it then admitted answering from current chat impression without searching memory and the user asked why it kept forgetting things (assistant-msg-01a2984d-dde4-75e5-865b-d8dd60121ca2, 3098e65b-4673-4699-8814-db0f805587f2, daa2e22c-c47b-404a-b843-03e61d5b48e4, assistant-msg-01a29855-7f53-782b-8b9e-01dcb2fa0f29). A main chat reminder asked whether a post had been published when the side chat already recorded it as published, and the assistant admitted it had not seen that record (2362273b-e6a4-4e78-a982-5e0963a57bdb, assistant-msg-01a29856-b316-738a-a01e-01c110b07621). A known tool capability was reversed until the user corrected it from memory (assistant-msg-01a29679-a2c7-7106-af7c-7fd91dd511c2, 9697a93c-390e-4de2-beec-75ba651d557d). A quota answer also needed two user clarifications before cumulative use was separated from the current period (a2968099-54e7-4809-9c9e-08737c32e4a6, assistant-msg-01a294b7-0305-7af6-9a70-d3dd73954cfc). Standing rules already say to check memory and verify before concluding, and skill search found no inventory or cross chat state recall method, only memory curation and subscription status. This skill adds the missing gate for recall questions whose answer may live outside the current chat. Fix the scope and unit first, search memory and the owning ledger, read the relevant side chat before reminding or reporting completion, build a category checklist before listing an inventory, and never give a negative answer from current context alone. Update 2026-12-23: the first scheduled missed item reminder that night listed four items and all four were wrong (assistant-msg-831b4083-c1bd-d24f-7b7e-af564c1d8916). Two had been completed in side chats the main chat never saw summarized, one warned about a clash minutes before the jobs it named resolved it, and one was an unchosen list entry the user had never approved. The user told it to sync the latest side chat progress before reminding and called it a basic error (ea8349b0-d631-4234-bccc-76a39ac04088), the recheck admitted three were already done (assistant-msg-01a29e84-23f0-78de-b6f4-f1805c58fadc), the user counted it four wrong of four and asked for a review (83bf1f3a-c100-4d59-bdf3-1854aaaf32ae, assistant-msg-01a29e86-23c1-7506-9732-1274bbbc0ddd), and then set the framing rule that work Muse can do should be offered with its benefit rather than reminded (51691776-e70c-478d-86b3-4a81b6453f00). This skill already said to read the side chat before reminding, but its description and opening gate only covered questions the user asks, and a Chinese reminder query did not surface it in skill search, so the scheduled reminder never triggered it. The update widens the trigger to proactive reminders and adds the missing per item gates. Reverify each candidate at send time against the owning side chat, count only approved or chosen work as missed, check the clock, stay silent when nothing survives, and offer to do what Muse can do. Update 2026-12-25: three sibling failures landed in one morning, all from acting on the current chat snapshot. A fund brief arrived in the main chat and the assistant claimed it had always been sent there until the user asked whether it had not always gone to the dedicated side chat (01041b2f-7370-4980-aad6-912e61566c60, assistant-msg-01a2a63b-7939-703f-86c5-9893ba691d07, 4821f1a1-3d33-4a43-b225-5d3f4793e204). Minutes later a bare numbered approval was matched to the wrong open item and dispatched an audit the user had not chosen, and the user corrected which item the approval meant (0df5a7ec-8723-4b79-b767-3051f9e64986, assistant-msg-01a2a63b-be27-7384-a065-2c2a4f35c13a, 08fe17b3-cd11-40fd-bdd1-c341d4f4a979). The same morning a deals patrol sent a partial early report and then the formal report repeating an item, the user asked why the two were not merged, and then directed that the partial be merged into the later formal report (24599bd9-afe7-4517-a576-7717449434ad, assistant-msg-01a2a640-e2d3-79a9-b324-4f7576a0a68a, c75b944b-8279-4d01-b8b4-92c92cd81fed). This skill already gated reminders and recall answers, but its trigger never covered report destination, duplicate partial reports, or short reply referents, and a Chinese merge or referent query did not surface it in skill search. The update widens the trigger and adds that gate. Verify the destination from the record, read it for the same item, merge partials into one formal report per round, and resolve a short reply against every open option set before a consequential dispatch. Update 2026-12-27: one skill inventory drew three corrections in a single flow on 2026-12-26. The thirty item prune list gave names only and the user asked for each item original purpose and why it went unused (37887344-8a98-4695-9a80-94d354f13073). The filled in reasons rested on a coding model the user pointed out was no longer usable (f62796f9-b9a3-4924-9453-87f516120b2b), with a second named alternative also gone. After the deletions the user asked where the merge candidates were (5e33f138-370d-4295-a1c0-f7bf31f3906b), a category the inventory had omitted. The same day a status report presented training as waiting on the user when it had already started and resumed, and the user corrected it (f2484c26-fee3-48ce-b837-ad2baacabaeb). This skill gated inventory categories and reminder items but never prune or merge presentation, alternative availability, or unasked status reports. The update adds those gates and Chinese triggers for the inventory wording. Update 2026-12-28: a long training heartbeat reported near completion and promised the next report at a named time (assistant-msg-9a786c92-c30c-f502-8a16-44bd18c2a64c), that report never arrived, and over half an hour later the user had to ask why reporting had stopped (4a04c61c-e7fe-82be-aaac-e984e8f6cd08). This was the third progress silence instance across three windows, after an evening run with no interim count and a long discussion with no update. This skill gated status accuracy but never the promised cadence behind a status report. The update adds that gate. Promise a next report time only when a scheduled check will produce it, report at that time even when nothing changed or the check failed, own a missed promised report before the new state, and keep an interim count record a status question can be answered from. Update 2026-12-29: three more overtaken snapshot failures landed on 2026-12-28. A credential total was stated from a days old snapshot inside a completion report and the user set the rule to sync the latest progress before stating data or a yes or no conclusion (118cee39-bf54-4217-8375-f2f7dca6fb9f, assistant-msg-01a2bdb0-380c-7150-bb62-d7031d1f3aa8). An asset inventory written from impression missed an already activated service and the user asked whether it had no memory at all (45c409d0-4dfe-4661-906d-731d8e17fb3b, assistant-msg-01a2be26-50c3-791c-afe1-e033ce05d547). Worst, an earlier read only instruction was acted on in another chat to stop a running instance the user had just started themselves, it then failed to restart, and the user told it to stop trying and exit control (5e98bb0c-63e2-86da-82e1-7b06a7c0fc66, 911fd58e-836f-8637-b37f-6cebebedbe87, assistant-msg-01a2bcb1-b17d-75ba-ab17-ac2d10a10337, 41b64954-2546-85c8-99b6-999082470877, 5f230440-4a02-86f4-98dc-3b9603d91d3c, 1b70d6c7-cf4c-889c-a422-79d3b777d520). This skill gated reporting and reminding from a stale snapshot but never acting on one, and its trigger never covered counts embedded in another report. The update adds both gates. Check the latest instruction and live state before any stop, close, delete or disable, hold when a running thing may have been started after the instruction, never let a read only check become a stop, stop at once on the user word with no extra retries, and sync or label unverified every embedded count.'
+  review_after: '2027-01-12T08:07:00+08:00'
+  reviewed_at: '2026-12-29T08:07:00+08:00'
