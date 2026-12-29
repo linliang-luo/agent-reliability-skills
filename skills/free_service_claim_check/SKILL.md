@@ -1,3 +1,8 @@
+---
+name: free-service-claim-check
+description: "Verify free, trial, cheap or connected service claims before recommending, registering, scheduling or relying on them, covering provisioned state, recurring terms, eligibility gates and dedicated versus shared capacity, and use it for 免费, 羊毛, 免费额度, 免费云电脑, 一人一台, 共享池, 排队, 试用, 占坑, and any free or cheap service claim."
+---
+
 # Free service claim check
 
 ## Classify the actual state

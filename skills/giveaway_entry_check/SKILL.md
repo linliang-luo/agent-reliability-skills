@@ -1,3 +1,8 @@
+---
+name: giveaway-entry-check
+description: "Enter a social giveaway or lottery only after reading its exact participation requirements, matching the comment style of the thread, and checking every notification and private message for a win, and use it for 抽奖, 参与抽奖, 评论太人机, 没看见要求, 私信核奖, and daily giveaway or lottery runs."
+---
+
 # Giveaway Entry Check
 
 ## Read the exact requirements before entering

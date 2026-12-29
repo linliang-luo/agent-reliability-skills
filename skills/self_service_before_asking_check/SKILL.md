@@ -1,3 +1,8 @@
+---
+name: self-service-before-asking-check
+description: "Exhaust signed in environments, saved logins, connected mailbox and same machine clipboard routes before asking the user to click, sign in, check mail or paste, and use it for 你自己不能搞吗, 你直接点一下不就登录了, 你重新登录不就行了, 总是喜欢把问题甩给我, 你不是链接了我的邮箱吗, 复制的到不了我手机, 直接贴进去, and any ask the user could bounce back as already doable."
+---
+
 # Self Service Before Asking Check
 
 Use this check before you ask the user to click, sign in again, look in their mailbox, paste something, approve something or check a status that a connected account, a signed in environment, a saved login or your own computer may already settle. The ask is the last step after a self service sweep, never the first response to a blocked screen.

@@ -1,3 +1,8 @@
+---
+name: batch-approval-draft-check
+description: "Show the exact draft text, destination and numbering for a batch approval before writing standing rules, memory, skills, ledgers or schedules, installing, deleting or publishing, and use it for 先给我看, 要写什么先给我看, 全做先给我看要写什么, 批量落盘, 按草稿落盘, and any numbered or star rated batch the user approves by direction."
+---
+
 # Batch Approval Draft Check
 
 Use this check when the user approves a batch of items by number, star rating or direction and the work will write standing rules, memory, skills, ledgers or schedules, install or delete items, or publish outward. Approving the direction of a batch is not approving text the user has not seen.

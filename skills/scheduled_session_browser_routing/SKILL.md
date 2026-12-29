@@ -1,3 +1,8 @@
+---
+name: scheduled-session-browser-routing
+description: "Route any scheduled, delegated or interactive browser task to the exact environment holding the sign-in, finding that session before dispatch and proving the environment before judging login state or asking the user to sign in, and use it for 定时任务, 登录态预检, 自动切换登录态, 我电脑不是登录了, 派错手机浏览器, 安全卡弹错, 领免费游戏, 按钮卡, 按钮卡改全自动, 自动专用, 屏蔽状态, 桌面控制选不中, 专用浏览器配置, 电脑Chrome versus 云端浏览器, 前台被抢, foreground_required, Muse窗口盖住, 空白标签选不中, 密码卡没发出来, 没看见密码卡, 重新发个密码卡, 我都没填密码, 我咋填, and scheduled check-ins or lottery runs."
+---
+
 # Session Browser Routing
 
 ## Find the session before an interactive dispatch

@@ -1,3 +1,8 @@
+---
+name: daily-routine-completion-check
+description: "Verify daily check-ins, reward claims and mini game routine tasks against the agreed queue and the inner task denominator before reporting them done, and use it for 每日代点, 每日任务, 签到, 咋没领完, 没领完, 里面的东西都没领, 还有里面的任务, 两个小游戏咋没做, 还没做完, 代点汇总, and any scheduled or interactive daily routine run."
+---
+
 # Daily Routine Completion Check
 
 Use this check for daily check-ins, reward claims, mini game tasks and any agreed set of routine items done on the user's behalf, scheduled or interactive. A routine item is done only when its terminal state inside the app proves it, not when a button was clicked or a page opened.

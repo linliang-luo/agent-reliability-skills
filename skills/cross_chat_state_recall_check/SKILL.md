@@ -1,3 +1,8 @@
+---
+name: cross-chat-state-recall-check
+description: "Verify assets, quotas, completion state and known capabilities against memory, ledgers and the relevant side chat before answering, reminding or sending a report from the current chat alone, and use it for 咱们有没有, 所有模型, 还有多少额度, 发了没, 做完没, 提醒, 催办, 遗漏提醒, 午夜提醒, 同步侧聊最新进度, 发错对话, 专用对话, 半成品并入正式汇报, 合并一条, 重复汇报, 1采纳, 选项指代, 短回复指代, 技能盘点, 淘汰候选, 合并候选, 原本作用, 为什么没用上, 不是已经开始了吗, 怎么停报了, 咋样了, 凭印象说话, 一点记忆都没有, 你把他关了, 别试了, 退出控制, 总数几条, 盘点自家资产, and any inventory, prune or merge decision, status recall, report delivery, proactive pending work report, embedded count, or stop, close, delete or disable action."
+---
+
 # Cross Chat State Recall Check
 
 Use this check whenever the user asks what they have, how much is left, whether something is already done, or what a known tool or service can do, whenever you are about to remind, chase or report pending work unasked, including a scheduled missed item reminder, whenever you send a scheduled or patrol report that has a dedicated destination chat, whenever you present an inventory for a keep, merge or retire decision, report the status of work already in motion or promise the next progress report time, whenever a count, total or asset claim is embedded inside a report about something else, whenever you are about to stop, close, delete, disable or restart something that may already be running, and whenever the user answers with a short numbered or approval reply whose referent could sit in another chat or card. The state may have been settled in another chat, a ledger or an earlier session. The current chat is one source among several, never the whole record, and a candidate list built earlier in the day is a snapshot that goes stale.
